@@ -722,15 +722,17 @@ html.theme-dark .theme-toggle .icon-moon { display: block; }
   box-shadow: 0 6px 18px rgba(35, 151, 140, 0.08);
 }
 .post-card-head {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 10px;
-  flex-wrap: wrap;
+  display: block;
 }
 .post-card-head h3,
 .post-card-head h2 { font-size: 1rem; line-height: 1.45; color: var(--text); }
-.post-card-head time { font-size: 0.75rem; color: var(--muted); white-space: nowrap; }
+.post-card-head time {
+  display: block;
+  margin-top: 6px;
+  font-size: 0.75rem;
+  color: var(--muted);
+  white-space: nowrap;
+}
 .post-card-excerpt {
   font-size: 0.8125rem;
   color: var(--muted);
