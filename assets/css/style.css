@@ -232,7 +232,12 @@ html.theme-dark .theme-toggle .icon-moon { display: block; }
 
 /* 项目卡片轮播 */
 .projects { margin: 0 0 40px; }
-.carousel-region { position: relative; }
+.carousel-region {
+  --carousel-arrow-size: 42px;
+  --carousel-gap: 14px;
+  --carousel-pause-offset: 12px;
+  position: relative;
+}
 .carousel { display: flex; align-items: center; gap: 14px; }
 .carousel-viewport { position: relative; flex: 1; overflow: hidden; border-radius: 16px; }
 .projects-track { display: flex; transition: transform .5s ease; }
@@ -246,7 +251,7 @@ html.theme-dark .theme-toggle .icon-moon { display: block; }
 .carousel-pause {
   position: absolute;
   inset-block-start: 12px;
-  inset-inline-end: 12px;
+  inset-inline-end: calc(var(--carousel-arrow-size) + var(--carousel-gap) + var(--carousel-pause-offset));
   z-index: 3;
   display: inline-grid;
   inline-size: 40px;
@@ -999,9 +1004,14 @@ html.theme-dark .theme-toggle .icon-moon { display: block; }
   .nav-links a { font-size: 0.8125rem; }
 
   /* 轮播：箭头缩小，不挤压内容 */
+  .carousel-region {
+    --carousel-arrow-size: 32px;
+    --carousel-gap: 6px;
+    --carousel-pause-offset: 10px;
+  }
   .carousel { gap: 6px; }
   .carousel-arrow { width: 32px; height: 32px; font-size: 1.125rem; }
-  .carousel-pause { inset-block-start: 10px; inset-inline-end: 10px; width: 36px; height: 36px; }
+  .carousel-pause { inset-block-start: 10px; width: 36px; height: 36px; }
 
   /* 卡片：缩小内边距；按钮布局已全局统一（左对齐等宽），此处只收紧尺寸 */
   .project-card { padding: 20px 18px; }

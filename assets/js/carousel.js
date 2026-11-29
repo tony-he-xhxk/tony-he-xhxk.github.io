@@ -1,4 +1,4 @@
-/* 项目卡片轮播：自动播放 + 可见暂停控制 + 键盘/悬停暂停 + 触屏滑动 */
+/* 项目卡片轮播：自动播放 + 可见暂停控制 + 键盘/悬停临时暂停 + 触屏滑动 */
 (function () {
   var region = document.querySelector('.carousel-region');
   var track = document.getElementById('projectsTrack');
@@ -79,7 +79,7 @@
       stop();
       return;
     }
-    /* 等 click/focus 事件全部结束再启动，避免晚到的 focusin 清掉新定时器。 */
+    /* 用户明确播放时忽略当前焦点/悬停条件，并从当前完整卡片开始重新计时。 */
     window.setTimeout(function () { start(true); }, 0);
   });
 
@@ -94,6 +94,7 @@
     start();
   });
 
+  /* 悬停和焦点只临时暂停；当前 CSS 过渡自然完成，不会冻结或跳卡。 */
   region.addEventListener('mouseenter', function () {
     hovering = true;
     if (!explicitPlay) stop();
