@@ -255,3 +255,8 @@ html.theme-dark .ai-comment-rules,
 html.theme-dark .ai-panel {
   border-color: var(--ma-line);
 }
+
+/* 行内引文深色覆盖：变量已随主题切换，仅调 :target 底色 */
+html.theme-dark [id^="ref-"]:target {
+  background: rgba(255, 179, 71, 0.14);
+}

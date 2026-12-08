@@ -46,3 +46,4 @@ permalink: /:year/:month/:day/:title/
 exclude:
   - zhuanlan/美式咖啡横评/美式咖啡评测数据.txt
   - work/
+  - "*.bak"

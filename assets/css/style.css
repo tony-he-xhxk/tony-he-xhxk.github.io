@@ -1526,3 +1526,33 @@ html.theme-dark .theme-toggle .icon-moon { display: block; }
 @media (prefers-reduced-motion: reduce) {
   .projects-track { transition: none; }
 }
+
+/* 行内引文（V-A）：虚线下划线 + 上标序号，与实线链接区分；颜色走主题变量
+ * 选择器带 .post-content 是为了压过上面 .post-content a 的实线规则（同特异性、位置靠后） */
+.post-content a.q,
+a.q {
+  color: inherit;
+  text-decoration: underline dashed var(--accent-dark);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+  text-decoration-skip-ink: none;
+}
+.post-content a.q:hover,
+a.q:hover { text-decoration-style: solid; }
+.q-n {
+  margin-left: 2px;
+  font-size: .72em;
+  line-height: 0;
+  color: var(--accent-dark);
+  cursor: help;
+  user-select: none;
+}
+/* 点击引文跳到文末参考条目时的瞬时提示；
+ * scroll-margin-top 让锚点落在 sticky 页眉（约 58px）下方，避免目标被盖住 */
+[id^="ref-"] {
+  scroll-margin-top: 82px;
+}
+[id^="ref-"]:target {
+  background: rgba(43, 179, 166, .14);
+  border-radius: 4px;
+}
