@@ -12,3 +12,5 @@ _*.md
 .workbuddy/
 # 本地备份文件，不入库
 *.bak
+# Jekyll 本地构建产物，不入库
+_site/
