@@ -244,7 +244,7 @@
     /* 引文上标是展示增强，任何情况下都不进剪贴板 */
     var plainProbe = document.createElement('div');
     plainProbe.appendChild(range.cloneContents());
-    plainProbe.querySelectorAll('.q-n').forEach(function (node) { node.remove(); });
+    plainProbe.querySelectorAll('.q-n, .code-lang-bar').forEach(function (node) { node.remove(); });
     var selectedText = plainProbe.textContent || '';
 
     if (!selectedText.trim() || selectedText.indexOf(license.link) !== -1) return;
@@ -256,7 +256,7 @@
     var fragment = range.cloneContents();
     var wrapper = document.createElement('div');
     wrapper.appendChild(fragment);
-    wrapper.querySelectorAll('.q-n').forEach(function (node) { node.remove(); });
+    wrapper.querySelectorAll('.q-n, .code-lang-bar').forEach(function (node) { node.remove(); });
     var richText = appendLicenseHtml(wrapper);
 
     event.clipboardData.setData('text/plain', plainText);

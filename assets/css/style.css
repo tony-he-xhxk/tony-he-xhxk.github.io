@@ -779,6 +779,20 @@ html.theme-dark .theme-toggle .icon-moon { display: block; }
 /* 代码块：源文件里一行就是一行，交给浏览器按容器宽度自动折行（不再需要手工调宽度） */
 .post-content pre { background: #f0fffd; color: #1f2d3d; padding: 14px; border-radius: 10px; margin-bottom: 14px; border: 1px solid var(--border); white-space: pre-wrap; word-break: break-word; overflow-wrap: anywhere; }
 .post-content pre code { background: none; padding: 0; color: inherit; }
+/* 代码块语言标签顶栏（code-lang.js 注入；负 margin 抵消 pre 的 14px 内边距贴合边缘） */
+.post-content pre > .code-lang-bar,
+.page pre > .code-lang-bar {
+  margin: -14px -14px 12px;
+  padding: 6px 14px;
+  border-bottom: 1px solid var(--border);
+  border-radius: 10px 10px 0 0;
+  background: rgba(43, 179, 166, 0.07);
+  color: var(--accent-dark);
+  font-size: 0.75rem;
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  line-height: 1.4;
+  user-select: none;
+}
 .post-content img { max-width: 100%; border-radius: 8px; }
 .post-content a,
 .content-license a {

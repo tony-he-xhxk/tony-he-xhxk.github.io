@@ -171,6 +171,14 @@ html.theme-dark .page pre {
   border-color: var(--ma-line);
 }
 
+/* 代码块语言标签顶栏（code-lang.js 注入） */
+html.theme-dark .post-content pre > .code-lang-bar,
+html.theme-dark .page pre > .code-lang-bar {
+  background: rgba(255, 217, 138, 0.08);
+  border-bottom-color: var(--ma-line);
+  color: var(--muted);
+}
+
 /* ---------- 内容许可 ---------- */
 html.theme-dark .content-license {
   background: rgba(255, 179, 71, 0.07);

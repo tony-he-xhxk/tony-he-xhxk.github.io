@@ -99,7 +99,7 @@ AI 不是只懂文字，它也能“听”。
 
 图2
 
-```text
+```bash
 (moss-music) root@autodl-container-678c4cb81e-e7498a72: /autodl-tmp/MOSS-Music# python ask.py "分析这首歌的情感，并给出理由" -n 512
 [音频] /root/autodl-tmp/MOSS-Music/audio/周杰伦-稻香.mp3 (3.4 MB)
 [提问] 分析这首歌的情感，并给出理由
@@ -114,7 +114,7 @@ AI 不是只懂文字，它也能“听”。
 
 图3
 
-```text
+```bash
 (moss-music) root@autodl-container-678c4cb81e-e7498a72: /autodl-tmp/MOSS-Music# python ask.py "分析这首歌的情感，并给出理由" -n 512 -f 1.mp3
 [音频] /root/autodl-tmp/MOSS-Music/audio/1.mp3 (7.9 MB)
 [提问]分析这首歌的情感，并给出理由
@@ -128,7 +128,7 @@ AI 不是只懂文字，它也能“听”。
 
 图4
 
-```text
+```bash
 (moss-music) root@autodl-container-678c4cb81e-e7498a72: /autodl-tmp/MOSS-Music# python ask.py "请分析这首歌的情感，并说明理由" -f 原恒星.mp3 -n 512
 [音频] /root/autodl-tmp/MOSS-Music/audio/原恒星.mp3 (5.5 MB)
 [提问]请分析这首歌的情感，并说明理由
